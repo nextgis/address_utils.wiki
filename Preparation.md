@@ -1,0 +1,1 @@
+Установка словарей: http://thorn731.blogspot.ru/2012/05/postgresql.html
